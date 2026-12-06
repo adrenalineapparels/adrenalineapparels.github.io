@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADRENALINE APPARELS CATALOG</title>
+<meta name="description" content="ADRENALINE APPARELS – custom apparel. Fully customisable with your name, number and logo. Browse the latest designs.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ADRENALINE APPARELS CATALOG">
+<meta property="og:description" content="Custom jerseys. Your team. Your design. Browse the ADRENALINE APPARELS catalog.">
+<!-- NOTE: some apps (WhatsApp) need an absolute URL here. After deploying, change to e.g. https://your-domain.com/img/og.jpg -->
+<meta property="og:image" content="https://adrenalineapparels.github.io/img/og.jpg">
+<meta property="og:url" content="https://adrenalineapparels.github.io/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23000%27/%3E%3Ctext x=%2750%25%27 y=%2772%25%27 font-size=%2750%27 font-weight=%27900%27 font-style=%27italic%27 font-family=%27Arial%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<main>
+  <section class="hero" aria-label="ADRENALINE APPARELS">
+    <div class="hero-copy">
+      <h1 class="hero-logo">
+        <img src="img/logo-white.png" alt="ADRENALINE APPARELS" width="3646" height="333">
+      </h1>
+      <p class="hero-tagline"><span>CUSTOM APPAREL</span></p>
+      <a class="hero-cta" href="https://wa.me/60173045006?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20this%20design" target="_blank" rel="noopener">Contact Us</a>
+    </div>
+  </section>
+
+  <section class="dotd" id="design-of-the-day" hidden>
+    <div class="dotd-inner">
+      <button type="button" class="dotd-media" id="dotdOpen">
+        <img id="dotdImg" width="1200" height="1600" alt="">
+      </button>
+      <div class="dotd-copy">
+        <h2>DESIGN OF THE DAY</h2>
+        <p class="dotd-code" id="dotdCode"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="listing" id="jerseys">
+    <div class="listing-head">
+      <h2>JERSEYS</h2>
+    </div>
+    <ul class="grid" id="grid"></ul>
+    <noscript><p class="noscript">Please enable JavaScript to view the catalog.</p></noscript>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-brand"><img src="img/logo-white.png" alt="ADRENALINE APPARELS" width="3646" height="333"></span>
+    <p>Last updated: 7 December 2026, 1:56 AM (Malaysia time, GMT+8)</p>
+    <p>&copy; ADRENALINE APPARELS</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Design viewer" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous design">&#8249;</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next design">&#8250;</button>
+  <figure class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="" width="1200" height="1600" draggable="false">
+    <figcaption><span id="lbCode"></span> <small id="lbPos"></small></figcaption>
+  </figure>
+</div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
