@@ -147,6 +147,10 @@
       if (el && p) el.src = p.thumb;
     };
     set("sublimation-jersey-designs", jersey);
+    /* Sublimation Corporate Uniforms circle: KP10 when present, else the first corporate design */
+    var corp = products.filter(function (p) { return categoryOf(p) === "sublimation-corporate"; });
+    var corpPick = corp.filter(function (p) { return p.code === "KP10"; })[0] || corp[0];
+    set("sublimation-corporate", corpPick);
   })();
 
   select(catFromHash() || DEFAULT_CAT, false);
