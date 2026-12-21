@@ -128,6 +128,10 @@
     var f1 = products.filter(function (p) { return categoryOf(p) === "f1-cotton"; });
     var f1Pick = f1.filter(function (p) { return p.code === "IMG_0050"; })[0] || f1[0];
     set("f1-cotton", f1Pick);
+    /* Customer Orders circle: Adrenaline-Designs---24 when present, else the first customer order design */
+    var co = products.filter(function (p) { return categoryOf(p) === "customer-orders"; });
+    var coPick = co.filter(function (p) { return p.code === "Adrenaline-Designs---24"; })[0] || co[0];
+    set("customer-orders", coPick);
   })();
 
   select(catFromHash() || DEFAULT_CAT, false);
